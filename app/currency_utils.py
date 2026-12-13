@@ -4,7 +4,6 @@ from math import isfinite
 
 from app.exceptions import InvalidInputError
 
-
 _MONEY_PATTERN = re.compile(r"\d+\.\d{2}")
 
 
